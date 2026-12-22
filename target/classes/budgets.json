@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Dawson",
+    "startDate": "2026-11-12",
+    "totalIncome": 2020.2,
+    "lineItems": [],
+    "needMoney": 1010.1,
+    "wantMoney": 506.05999999999995,
+    "savingMoney": 404.04
+  },
+  {
+    "name": "Caitlyn",
+    "startDate": "2026-11-12",
+    "totalIncome": 3030.3,
+    "lineItems": [],
+    "needMoney": 1515.15,
+    "wantMoney": 909.09,
+    "savingMoney": 606.0600000000001
+  }
+]
